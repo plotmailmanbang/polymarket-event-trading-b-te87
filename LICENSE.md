@@ -1,4 +1,4 @@
-# 
+# Polymarket rare Automation Script: volume-analysis & decentralized-trading is the best Polymarket automation-script, featuring volume-analysis and decentralized-trading. Smart,
 
 
 
